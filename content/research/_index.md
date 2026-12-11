@@ -21,7 +21,8 @@ For a brief overview of the papers listed below and other ongoing projects, see 
 
 **Noisy Expectations \& Business Cycles**  
 <small><em>with Patrick Fève and Alain Guay</em></small>  
-[[paper]](/noisy-news.pdf)&nbsp;&nbsp;&nbsp;[[slides]](/slides_noisy_news.pdf)  
+[[slides]](/slides_noisy_news.pdf)
+ <!--[[paper]](/noisy-news.pdf)&nbsp;&nbsp;&nbsp;--> 
 
 **Inflation, Attention \& Expectations**  
 <small><em>with Massimiliano Marcellino and Dalibor Stevanovic</em></small>  
